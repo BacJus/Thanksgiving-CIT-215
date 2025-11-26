@@ -1,0 +1,29 @@
+{
+  "Search": [
+    {
+      "Title": "Harry Potter and the Sorcerer's Stone",
+      "Year": "2001",
+      "Rating": "7.6"
+    },
+    {
+      "Title": "Harry Potter and the Chamber of Secrets",
+      "Year": "2002",
+      "Rating": "7.4"
+    },
+    {
+      "Title": "Harry Potter and the Prisoner of Azkaban",
+      "Year": "2004",
+      "Rating": "7.9"
+    },
+    {
+      "Title": "Harry Potter and the Goblet of Fire",
+      "Year": "2005",
+      "Rating": "7.7"
+    },
+    {
+      "Title": "Harry Potter and the Order of the Phoenix",
+      "Year": "2007",
+      "Rating": "7.5"
+    }
+  ]
+}
